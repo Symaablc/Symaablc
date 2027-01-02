@@ -109,40 +109,6 @@ electronics, and research & development.
 
 ---
 
-## 🏢 Professional Experience
-
-### Vestel Mobility
-
-**Hardware & Embedded Software Intern**
-
-<img src="https://img.shields.io/badge/EV_Charging_Systems-0891B2?style=flat-square" alt="EV Charging"/>
-<img src="https://img.shields.io/badge/Embedded_Software-7C3AED?style=flat-square" alt="Embedded Software"/>
-<img src="https://img.shields.io/badge/System_Validation-DB2777?style=flat-square" alt="System Validation"/>
-
-During my internship at Vestel Mobility, I gained
-practical industry experience in electric vehicle
-charging systems, embedded software development,
-electronic hardware, and system verification.
-
-### Technical Contributions
-
-- Embedded C and microcontroller programming
-- GPIO configuration and relay control
-- UART communication and serial data monitoring
-- ADC integration and sensor data acquisition
-- RS232 and RS485 communication testing
-- Hardware-software integration and debugging
-- Emergency stop and fault-handling validation
-- Embedded Linux and Ethernet interface testing
-- Hardware verification and thermal testing
-- Git-based software development workflows
-
-This experience strengthened my understanding of
-industrial engineering processes, embedded software,
-system reliability, and multidisciplinary teamwork.
-
----
-
 ## 💻 Technology Universe
 
 ### 👩‍💻 Programming Languages
@@ -296,68 +262,6 @@ machine learning, and medical image analysis.
 </td>
 </tr>
 </table>
-
----
-
-## ⚡ Engineering Competencies
-
-| Engineering Domain | Technical Background |
-| :--- | :--- |
-| 💻 **Embedded Software** | Embedded C, Microcontrollers, GPIO, ADC, PWM |
-| 🔌 **Communication** | UART, SPI, I2C, RS232, RS485, Ethernet |
-| ⚙️ **Hardware Integration** | Sensors, Motor Control, Relay Control |
-| 🐧 **Operating Systems** | Linux, Ubuntu, Embedded Linux Fundamentals |
-| 🔍 **Testing & Validation** | Debugging, Functional Testing, Fault Analysis |
-| 📐 **Engineering Design** | Circuit Analysis, Simulation, Mechanical Design |
-| 📱 **Application Development** | Flutter, Dart, Firebase |
-| 🧠 **Artificial Intelligence** | Deep Learning, Machine Learning, Image Processing |
-| 🔬 **Research & Development** | Technical Research, Project Development, Documentation |
-
----
-
-## 🎯 Learning Roadmap
-
-I am continuously developing my skills to build
-reliable and industry-oriented embedded software.
-
-```mermaid
-graph TD
-    A["Advanced Embedded C"] --> B["STM32"]
-    B --> C["FreeRTOS"]
-    B --> D["CAN Bus"]
-    B --> H["Bare-Metal Programming"]
-    C --> E["Firmware Development"]
-    D --> E
-    H --> E
-    E --> F["Embedded Linux"]
-    E --> G["Firmware Testing"]
-
-    style A fill:#7c3aed,color:#ffffff,stroke:#7c3aed
-    style B fill:#2563eb,color:#ffffff,stroke:#2563eb
-    style C fill:#0891b2,color:#ffffff,stroke:#0891b2
-    style D fill:#db2777,color:#ffffff,stroke:#db2777
-    style H fill:#9333ea,color:#ffffff,stroke:#9333ea
-    style E fill:#4338ca,color:#ffffff,stroke:#4338ca
-    style F fill:#059669,color:#ffffff,stroke:#059669
-    style G fill:#ea580c,color:#ffffff,stroke:#ea580c
-```
-
----
-
-## 🚀 Career Interests
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Embedded_Software-7C3AED?style=for-the-badge" alt="Embedded Software"/>
-  <img src="https://img.shields.io/badge/Firmware_Development-2563EB?style=for-the-badge" alt="Firmware Development"/>
-  <img src="https://img.shields.io/badge/Automotive_Electronics-0891B2?style=for-the-badge" alt="Automotive Electronics"/>
-  <img src="https://img.shields.io/badge/Medical_Electronics-DB2777?style=for-the-badge" alt="Medical Electronics"/>
-  <img src="https://img.shields.io/badge/Hardware_Development-EA580C?style=for-the-badge" alt="Hardware Development"/>
-  <img src="https://img.shields.io/badge/Research_and_Development-059669?style=for-the-badge" alt="Research and Development"/>
-</p>
-
-I am open to engineering opportunities,
-professional collaborations, and innovative projects
-that allow me to contribute, learn, and grow as an engineer.
 
 ---
 
